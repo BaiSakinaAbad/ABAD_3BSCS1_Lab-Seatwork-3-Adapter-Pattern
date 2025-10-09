@@ -1,4 +1,8 @@
-public class AttendanceSystemAdapter implements SchoolManagementApp{
+package adapters;
+
+import adaptees.AttendanceSystem;
+
+public class AttendanceSystemAdapter implements SchoolManagementApp {
     private AttendanceSystem attendanceSystem;
 
     public AttendanceSystemAdapter(AttendanceSystem attendanceSystem) {

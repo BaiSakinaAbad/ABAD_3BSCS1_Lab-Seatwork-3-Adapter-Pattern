@@ -1,4 +1,8 @@
-public class GradingSystemAdapter implements SchoolManagementApp{
+package adapters;
+
+import adaptees.GradingSystem;
+
+public class GradingSystemAdapter implements SchoolManagementApp {
     private GradingSystem gradingSystem;
 
     public GradingSystemAdapter(GradingSystem gradingSystem) {
