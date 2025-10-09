@@ -18,4 +18,5 @@ Adapter Objects:
     adapters.GradingSystemAdapter - An adapter for integrating the grading system into the school management application. It adapts the adaptees.GradingSystem to the adapters.SchoolManagementApp interface, translating integrateSystem() to recordGrades().
     adapters.LibrarySystemAdapter - An adapter for integrating the library management system into the school management application. It adapts the adaptees.LibrarySystem to the adapters.SchoolManagementApp interface, translating integrateSystem() to manageBooks().
 
+
 ![uml class diagram](UML CLASS DIAGRAM SW.png)
