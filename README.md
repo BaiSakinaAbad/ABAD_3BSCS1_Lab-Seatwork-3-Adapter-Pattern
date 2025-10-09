@@ -19,4 +19,6 @@ Adapter Objects:
     adapters.LibrarySystemAdapter - An adapter for integrating the library management system into the school management application. It adapts the adaptees.LibrarySystem to the adapters.SchoolManagementApp interface, translating integrateSystem() to manageBooks().
 
 
-![uml class diagram](UML CLASS DIAGRAM SW.png)
+<img src="https://github.com/BaiSakinaAbad/ABAD_3BSCS1_Lab-Seatwork-3-Adapter-Pattern/blob/main/UML%20CLASS%20DIAGRAM%20SW.png?raw=true" 
+     alt="UML Class Diagram" 
+     width="800">
